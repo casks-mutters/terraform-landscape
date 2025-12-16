@@ -57,3 +57,10 @@ terraform plan ... | docker run -i --rm landscape
 ## License
 
 This project is released under the [Apache 2.0 license](LICENSE).
+
+## Usage
+
+For cleaner output in terminals and CI logs, disable color codes:
+
+```bash
+terraform plan -no-color ... | landscape
